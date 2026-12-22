@@ -18,6 +18,7 @@ hyperframe==6.1.0
 idna==3.21
 multidict==7.2.1
 packaging==26.4
+Pillow==13.0.0
 postgrest==2.34.1
 propcache==0.5.4
 psycopg2-binary==2.9.13
@@ -38,5 +39,6 @@ tzdata==2026.6
 websockets==15.0.1
 yarl==1.25.1
 tensorflow==2.22.0
+tf-keras==2.22.0
 opencv-python==5.1.0.95
 numpy==2.5.5
