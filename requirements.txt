@@ -37,3 +37,6 @@ typing_extensions==4.16.0
 tzdata==2026.6
 websockets==15.0.1
 yarl==1.25.1
+tensorflow==2.22.0
+opencv-python==5.1.0.95
+numpy==2.5.5
