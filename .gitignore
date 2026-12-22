@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
+
+# Machine learning temporary files
+runs/
+*.log
+
+ml/dataset/
+ml/accident_data/
+test.mp4
+ml/debug_frames/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+
+# Local backup
+README.local.md
